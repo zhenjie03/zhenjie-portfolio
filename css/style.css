@@ -604,9 +604,16 @@ img { max-width: 100%; display: block; }
   .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 }
 
+@media (max-width: 860px) {
+  .section { padding: 72px 24px; }
+  .section-head { margin-bottom: 36px; }
+}
+
 @media (max-width: 640px) {
   .projects-grid, .skills-grid, .achieve-grid, .contact-grid, .about-stats, .edu-grid, .cert-grid {
     grid-template-columns: 1fr;
   }
   .hero { padding-top: 120px; }
+  .section { padding: 56px 20px; }
+  .section-head { margin-bottom: 28px; }
 }
