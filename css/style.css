@@ -241,9 +241,9 @@ img { max-width: 100%; display: block; }
 .section {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 100px 24px;
+  padding: 80px 24px;
 }
-.section-head { margin-bottom: 48px; max-width: 640px; }
+.section-head { margin-bottom: 40px; max-width: 640px; }
 .tag {
   display: inline-block;
   font-size: 0.8rem;
@@ -605,8 +605,8 @@ img { max-width: 100%; display: block; }
 }
 
 @media (max-width: 860px) {
-  .section { padding: 72px 24px; }
-  .section-head { margin-bottom: 36px; }
+  .section { padding: 64px 24px; }
+  .section-head { margin-bottom: 32px; }
 }
 
 @media (max-width: 640px) {
