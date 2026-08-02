@@ -27,6 +27,7 @@ const roles = [
   "IoT Developer",
   "Full-Stack Web Developer",
   "Firmware & FOTA Specialist",
+  "CCNA & AWS Certified",
 ];
 const typewriteEl = document.getElementById("typewrite");
 let roleIndex = 0;
