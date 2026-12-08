@@ -1,25 +1,20 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ZhenJie's Portfolio</title>
-<meta name="description" content="Chai Zhen Jie's personal portfolio — Embedded Software Engineer specializing in IoT, firmware, and full-stack web development.">
+<meta name="description" content="Chai Zhen Jie's personal portfolio — Embedded Software Engineer working on BSP features for cellular IoT modules: file systems, FOTA, peripherals, GNSS and audio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<div class="bg-decor" aria-hidden="true">
-  <div class="blob blob-1"></div>
-  <div class="blob blob-2"></div>
-  <div class="blob blob-3"></div>
-</div>
-
 <header class="navbar" id="navbar">
   <div class="nav-inner">
-    <a href="#home" class="logo">CZJ<span class="dot">.</span></a>
+    <a href="#home" class="logo">CZJ</a>
     <nav class="nav-links" id="navLinks">
       <a href="#about">About</a>
       <a href="#education">Education</a>
@@ -30,7 +25,7 @@
       <a href="#achievements">Achievements</a>
       <a href="#contact" class="nav-cta">Contact</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -40,42 +35,53 @@
 
   <!-- HERO -->
   <section id="home" class="hero">
-    <div class="hero-inner">
-      <p class="eyebrow reveal">👋 Hello, I'm</p>
-      <h1 class="hero-title reveal">Chai Zhen Jie</h1>
-      <p class="hero-role reveal">
-        <span class="typewrite" id="typewrite"></span><span class="cursor">|</span>
+    <div class="hero-text">
+      <p class="hero-name">Chai Zhen Jie</p>
+      <h1>I build firmware for cellular IoT modules</h1>
+      <p class="hero-desc">
+        Embedded Software Engineer at Quectel Wireless Solutions, responsible for BSP features: embedded file
+        systems, FOTA upgrades, low-speed peripherals, GNSS and audio
       </p>
-      <p class="hero-desc reveal">
-        I build the firmware that keeps cellular IoT devices talking — currently as an Embedded Software
-        Engineer at <strong>Quectel Wireless Solutions</strong>. CCNA and AWS certified, with a full-stack
-        and IoT background from UTAR, I like working across the whole stack: from bootloader to browser.
-      </p>
-      <div class="hero-actions reveal">
-        <a href="#projects" class="btn btn-primary">View Projects</a>
-        <a href="assets/ChaiZhenJie_Resume.pdf" class="btn btn-outline" download>Download Resume ↓</a>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="assets/ChaiZhenJie_Resume.pdf" class="btn btn-secondary" download><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Download resume</a>
       </div>
-      <div class="hero-socials reveal">
-        <a href="mailto:jiejiechai13579@gmail.com" aria-label="Email">✉️</a>
-        <a href="https://github.com/zhenjie03" target="_blank" rel="noopener" aria-label="GitHub">🐙</a>
-        <a href="tel:+60111086957" aria-label="Phone">📞</a>
+      <div class="hero-socials">
+        <a href="mailto:jiejiechai13579@gmail.com" aria-label="Email"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+        <a href="https://github.com/zhenjie03" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>
+        <a href="tel:+601110869579" aria-label="Phone"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
       </div>
     </div>
-    <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+
+    <figure class="console">
+      <div class="console-bar"><span>Serial console</span><span>FOTA over HTTPS</span></div>
+      <ol class="console-log">
+        <li><span class="src">boot</span>Application started</li>
+        <li><span class="src">fota</span>Update package found</li>
+        <li><span class="src">https</span>Downloading package</li>
+        <li class="console-progress"><span class="src"></span><span class="bar"></span><span>100%</span></li>
+        <li><span class="src">fota</span>Checksum verified</li>
+        <li><span class="src">flash</span>Writing to external NOR Flash</li>
+        <li><span class="src">boot</span>Bootloader applying update</li>
+        <li><span class="src">fs</span>File system mounted</li>
+        <li class="console-done"><span class="src">fota</span>Update complete<span class="led"></span></li>
+      </ol>
+      <figcaption>Illustration of a firmware update, not a real device log</figcaption>
+    </figure>
   </section>
 
   <!-- ABOUT -->
   <section id="about" class="section">
-    <div class="section-head reveal">
-      <span class="tag">01 · About</span>
-      <h2>About Me</h2>
+    <div class="section-head">
+      <h2>About</h2>
     </div>
     <div class="about-grid">
-      <div class="about-text reveal">
+      <div class="about-text">
         <p>
-          At <strong>Quectel Wireless Solutions</strong>, I develop and validate embedded firmware for
-          cellular IoT modules — chasing down bootloader quirks, FOTA edge cases, and file-system bugs
-          so devices in the field stay reliable and up to date.
+          At <strong>Quectel Wireless Solutions</strong>, I work on the BSP side of firmware for cellular IoT
+          modules: embedded file systems, FOTA upgrades, low-speed peripherals, GNSS and audio. I chase
+          down bootloader quirks, update edge cases and file-system bugs so devices in the field stay
+          reliable and up to date.
         </p>
         <p>
           My background is broader than embedded, though. A Communication &amp; Networking degree from
@@ -88,22 +94,22 @@
           next one worth debugging.
         </p>
       </div>
-      <div class="about-stats reveal">
-        <div class="stat-card">
+      <div class="about-stats">
+        <div class="stat">
           <span class="stat-num">3.49</span>
-          <span class="stat-label">CGPA · Honours Degree</span>
+          <span class="stat-label">CGPA, honours degree</span>
         </div>
-        <div class="stat-card">
+        <div class="stat">
           <span class="stat-num">4</span>
-          <span class="stat-label">Professional Certifications</span>
+          <span class="stat-label">Professional certifications</span>
         </div>
-        <div class="stat-card">
+        <div class="stat">
           <span class="stat-num">3</span>
-          <span class="stat-label">Full-stack &amp; IoT Projects</span>
+          <span class="stat-label">Full-stack and IoT projects</span>
         </div>
-        <div class="stat-card">
+        <div class="stat">
           <span class="stat-num">4</span>
-          <span class="stat-label">Languages Spoken</span>
+          <span class="stat-label">Languages spoken</span>
         </div>
       </div>
     </div>
@@ -111,12 +117,11 @@
 
   <!-- EDUCATION -->
   <section id="education" class="section">
-    <div class="section-head reveal">
-      <span class="tag">02 · Education</span>
+    <div class="section-head">
       <h2>Education</h2>
     </div>
     <div class="edu-grid">
-      <div class="edu-card reveal">
+      <div class="edu-card">
         <div class="edu-top">
           <h3>Bachelor of Information Technology (Honours)</h3>
           <span class="timeline-date">Oct 2022 – Oct 2025</span>
@@ -124,10 +129,10 @@
         <p class="timeline-company">Universiti Tunku Abdul Rahman (UTAR) · Kampar, Perak</p>
         <p class="edu-major">Communication and Networking · CGPA 3.49</p>
         <ul class="tech-tags">
-          <li>🏅 President's List</li><li>🏅 Dean's List ×2</li>
+          <li>President's List</li><li>Dean's List ×2</li>
         </ul>
         <div class="edu-coursework">
-          <span class="edu-coursework-label">Relevant Coursework</span>
+          <span class="edu-coursework-label">Relevant coursework</span>
           <div class="pill-row">
             <span class="pill">Programming Concepts (C++)</span>
             <span class="pill">Data Structures &amp; Algorithms</span>
@@ -138,7 +143,7 @@
           </div>
         </div>
       </div>
-      <div class="edu-card reveal">
+      <div class="edu-card">
         <div class="edu-top">
           <h3>Foundation in Science</h3>
           <span class="timeline-date">Oct 2021 – Oct 2022</span>
@@ -146,7 +151,7 @@
         <p class="timeline-company">Universiti Tunku Abdul Rahman (UTAR) · Kampar, Perak</p>
         <p class="edu-major">CGPA 3.50</p>
         <ul class="tech-tags">
-          <li>🏅 Dean's List</li>
+          <li>Dean's List</li>
         </ul>
         <div class="edu-coursework">
           <span class="edu-coursework-label">Coursework</span>
@@ -165,20 +170,19 @@
 
   <!-- EXPERIENCE -->
   <section id="experience" class="section">
-    <div class="section-head reveal">
-      <span class="tag">03 · Experience</span>
-      <h2>Work Experience</h2>
+    <div class="section-head">
+      <h2>Work experience</h2>
     </div>
     <div class="timeline">
-      <div class="timeline-item reveal">
-        <div class="timeline-dot"></div>
+      <div class="timeline-item">
         <div class="timeline-card">
           <div class="timeline-top">
             <h3>Embedded Software Engineer</h3>
-            <span class="timeline-date">Nov 2025 – Present</span>
+            <span class="timeline-date"><span class="led"></span>Nov 2025 – Present</span>
           </div>
           <p class="timeline-company">Quectel Wireless Solutions Penang Sdn. Bhd.</p>
           <ul>
+            <li>Responsible for BSP features, including the embedded file system, FOTA upgrades, low-speed peripherals, GNSS and audio.</li>
             <li>Developed and validated embedded firmware for cellular IoT modules using Quectel Open SDK and Standard Firmware platforms.</li>
             <li>Developed and executed test cases for HTTP/HTTPS FOTA, FTP, file system operations, and peripheral integration.</li>
             <li>Investigated and resolved firmware issues related to bootloader behaviour, external NOR Flash storage, file systems, and OTA upgrade mechanisms.</li>
@@ -186,8 +190,7 @@
           </ul>
         </div>
       </div>
-      <div class="timeline-item reveal">
-        <div class="timeline-dot"></div>
+      <div class="timeline-item">
         <div class="timeline-card">
           <div class="timeline-top">
             <h3>Software Engineer Intern</h3>
@@ -207,33 +210,29 @@
 
   <!-- PROJECTS -->
   <section id="projects" class="section">
-    <div class="section-head reveal">
-      <span class="tag">04 · Projects</span>
-      <h2>Featured Projects</h2>
+    <div class="section-head">
+      <h2>Projects</h2>
     </div>
     <div class="projects-grid">
-      <article class="project-card reveal">
-        <div class="project-icon">📚</div>
+      <article class="project-card">
         <h3>Library Management System with RFID Automation</h3>
-        <p class="project-note">Final Year Project</p>
+        <p class="project-note">Final year project</p>
         <p>Automated book borrowing/returns with a Raspberry Pi + RFID reader for real-time tag scanning, backed by a scalable MySQL schema.</p>
         <ul class="tech-tags">
           <li>Vue.js</li><li>PHP</li><li>MySQL</li><li>Raspberry Pi</li><li>RFID</li>
         </ul>
       </article>
-      <article class="project-card reveal">
-        <div class="project-icon">🌱</div>
+      <article class="project-card">
         <h3>Smart Agriculture Monitoring System</h3>
-        <p class="project-note">IoT Project</p>
+        <p class="project-note">IoT project</p>
         <p>Real-time environmental monitoring pipeline with MQTT sensor communication, Node-RED dashboards, InfluxDB time-series storage, and alert notifications.</p>
         <ul class="tech-tags">
           <li>MQTT</li><li>Node-RED</li><li>InfluxDB</li><li>Raspberry Pi</li><li>Ubidots</li>
         </ul>
       </article>
-      <article class="project-card reveal">
-        <div class="project-icon">💆</div>
+      <article class="project-card">
         <h3>Beauty SPA Booking System</h3>
-        <p class="project-note">Full-stack Web App</p>
+        <p class="project-note">Full-stack web app</p>
         <p>Full-stack booking platform with user registration, service selection, appointment scheduling, and an admin dashboard for managing bookings.</p>
         <ul class="tech-tags">
           <li>PHP</li><li>MySQL</li><li>XAMPP</li>
@@ -244,38 +243,43 @@
 
   <!-- SKILLS -->
   <section id="skills" class="section">
-    <div class="section-head reveal">
-      <span class="tag">05 · Skills</span>
-      <h2>Technical Skills</h2>
+    <div class="section-head">
+      <h2>Technical skills</h2>
     </div>
     <div class="skills-grid">
-      <div class="skill-card reveal">
-        <h3>Programming Languages</h3>
+      <div class="skill-card">
+        <h3>Firmware and BSP</h3>
+        <div class="pill-row">
+          <span class="pill">Embedded file systems</span><span class="pill">FOTA</span><span class="pill">Low-speed peripherals</span><span class="pill">GNSS</span><span class="pill">Audio</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Programming languages</h3>
         <div class="pill-row">
           <span class="pill">C/C++</span><span class="pill">Java</span><span class="pill">Python</span>
           <span class="pill">PHP</span><span class="pill">JavaScript</span><span class="pill">SQL</span>
         </div>
       </div>
-      <div class="skill-card reveal">
-        <h3>Web Technologies</h3>
+      <div class="skill-card">
+        <h3>Web technologies</h3>
         <div class="pill-row">
           <span class="pill">Vue.js</span><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">MySQL</span>
         </div>
       </div>
-      <div class="skill-card reveal">
-        <h3>IoT &amp; Embedded</h3>
+      <div class="skill-card">
+        <h3>IoT and embedded</h3>
         <div class="pill-row">
           <span class="pill">Raspberry Pi</span><span class="pill">RFID</span><span class="pill">MQTT</span>
           <span class="pill">Node-RED</span><span class="pill">InfluxDB</span><span class="pill">Ubidots</span>
         </div>
       </div>
-      <div class="skill-card reveal">
-        <h3>Tools &amp; Platforms</h3>
+      <div class="skill-card">
+        <h3>Tools and platforms</h3>
         <div class="pill-row">
           <span class="pill">GitHub</span><span class="pill">VirtualBox</span><span class="pill">Ubuntu Linux</span><span class="pill">Microsoft Office</span>
         </div>
       </div>
-      <div class="skill-card reveal">
+      <div class="skill-card">
         <h3>Languages</h3>
         <div class="pill-row">
           <span class="pill">English</span><span class="pill">Mandarin</span><span class="pill">Malay</span><span class="pill">Hokkien</span>
@@ -286,93 +290,82 @@
 
   <!-- CERTIFICATIONS -->
   <section id="certifications" class="section">
-    <div class="section-head reveal">
-      <span class="tag">06 · Certifications</span>
+    <div class="section-head">
       <h2>Certifications</h2>
     </div>
     <div class="cert-grid">
-      <a class="cert-card reveal" href="https://www.credly.com/badges/2d93c9d6-78b2-4e5f-b9e2-6dd2b6d6f403/linked_in_profile" target="_blank" rel="noopener">
-        <div class="cert-icon">🌐</div>
+      <a class="cert-card" href="https://www.credly.com/badges/2d93c9d6-78b2-4e5f-b9e2-6dd2b6d6f403/linked_in_profile" target="_blank" rel="noopener">
         <h3>CCNA: Enterprise Networking, Security, and Automation</h3>
         <p class="cert-issuer">Cisco Networking Academy</p>
-        <span class="cert-link">View Credential →</span>
+        <span class="cert-link">View credential<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
       </a>
-      <a class="cert-card reveal" href="https://www.credly.com/badges/88fa61ad-8a25-40cd-a716-10f6de40c498/linked_in_profile" target="_blank" rel="noopener">
-        <div class="cert-icon">🔀</div>
+      <a class="cert-card" href="https://www.credly.com/badges/88fa61ad-8a25-40cd-a716-10f6de40c498/linked_in_profile" target="_blank" rel="noopener">
         <h3>CCNA: Switching, Routing, and Wireless Essentials</h3>
         <p class="cert-issuer">Cisco Networking Academy</p>
-        <span class="cert-link">View Credential →</span>
+        <span class="cert-link">View credential<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
       </a>
-      <a class="cert-card reveal" href="https://www.credly.com/badges/4dcede91-8035-45b7-8524-8855aeb620ff/linked_in_profile" target="_blank" rel="noopener">
-        <div class="cert-icon">📡</div>
+      <a class="cert-card" href="https://www.credly.com/badges/4dcede91-8035-45b7-8524-8855aeb620ff/linked_in_profile" target="_blank" rel="noopener">
         <h3>CCNA: Introduction to Networks</h3>
         <p class="cert-issuer">Cisco Networking Academy</p>
-        <span class="cert-link">View Credential →</span>
+        <span class="cert-link">View credential<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
       </a>
-      <a class="cert-card reveal" href="https://www.credly.com/badges/733b2178-da4f-437f-872c-5d8c6014a304/linked_in_profile" target="_blank" rel="noopener">
-        <div class="cert-icon">☁️</div>
+      <a class="cert-card" href="https://www.credly.com/badges/733b2178-da4f-437f-872c-5d8c6014a304/linked_in_profile" target="_blank" rel="noopener">
         <h3>AWS Academy Graduate — Cloud Foundations</h3>
         <p class="cert-issuer">AWS Academy</p>
-        <span class="cert-link">View Credential →</span>
+        <span class="cert-link">View credential<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
       </a>
     </div>
   </section>
 
   <!-- ACHIEVEMENTS -->
   <section id="achievements" class="section">
-    <div class="section-head reveal">
-      <span class="tag">07 · Achievements</span>
-      <h2>Extracurricular &amp; Achievements</h2>
+    <div class="section-head">
+      <h2>Extracurricular and achievements</h2>
     </div>
     <div class="achieve-grid">
-      <div class="achieve-card reveal">
-        <div class="achieve-icon">🚩</div>
+      <div class="achieve-card">
         <h3>The Amazing CyberHunt 2024</h3>
-        <p>Participant, Capture the Flag Challenge</p>
+        <p>Participant, Capture the Flag challenge</p>
       </div>
-      <div class="achieve-card reveal">
-        <div class="achieve-icon">🏆</div>
+      <div class="achieve-card">
         <h3>Hack Attack 1.0 · 2024</h3>
-        <p>Top 10 Finalist</p>
+        <p>Top 10 finalist</p>
       </div>
-      <div class="achieve-card reveal">
-        <div class="achieve-icon">🎓</div>
+      <div class="achieve-card">
         <h3>President's List Award</h3>
-        <p>UTAR Academic Honour</p>
+        <p>UTAR academic honour</p>
       </div>
-      <div class="achieve-card reveal">
-        <div class="achieve-icon">🎓</div>
+      <div class="achieve-card">
         <h3>Dean's List Award ×2</h3>
-        <p>UTAR Academic Honour</p>
+        <p>UTAR academic honour</p>
       </div>
     </div>
   </section>
 
   <!-- CONTACT -->
   <section id="contact" class="section contact-section">
-    <div class="section-head reveal">
-      <span class="tag">08 · Contact</span>
-      <h2>Let's Connect</h2>
-      <p class="section-sub">Open to opportunities in embedded systems, IoT, and full-stack development. Feel free to reach out.</p>
+    <div class="section-head">
+      <h2>Contact</h2>
+      <p class="section-sub">Open to opportunities in embedded systems, IoT, and full-stack development</p>
     </div>
-    <div class="contact-grid reveal">
+    <div class="contact-grid">
       <a href="mailto:jiejiechai13579@gmail.com" class="contact-card">
-        <span class="contact-icon">✉️</span>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
         <span class="contact-label">Email</span>
         <span class="contact-value">jiejiechai13579@gmail.com</span>
       </a>
-      <a href="tel:+60111086957" class="contact-card">
-        <span class="contact-icon">📞</span>
+      <a href="tel:+601110869579" class="contact-card">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         <span class="contact-label">Phone</span>
         <span class="contact-value">011-1086 9579</span>
       </a>
       <a href="https://github.com/zhenjie03" target="_blank" rel="noopener" class="contact-card">
-        <span class="contact-icon">🐙</span>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
         <span class="contact-label">GitHub</span>
         <span class="contact-value">@zhenjie03</span>
       </a>
-      <a href="assets/ChaiZhenJie_Resume.pdf" download class="contact-card contact-card-accent">
-        <span class="contact-icon">📄</span>
+      <a href="assets/ChaiZhenJie_Resume.pdf" download class="contact-card">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
         <span class="contact-label">Resume</span>
         <span class="contact-value">Download PDF</span>
       </a>
@@ -382,7 +375,7 @@
 </main>
 
 <footer class="footer">
-  <p>&copy; <span id="year"></span> Chai Zhen Jie. Built with care.</p>
+  <p>&copy; <span id="year"></span> Chai Zhen Jie</p>
 </footer>
 
 <script src="js/main.js"></script>
